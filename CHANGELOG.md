@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `gemini-extension.json`, the manifest the Gemini CLI extension gallery indexes.
 - `SECURITY.md`, with a disclosure channel and a plain statement of what the skill reads, runs and writes on a user's machine.
-- Install instructions for Gemini CLI, GitHub Copilot CLI, JetBrains Junie, `npx skills add`, and clients that discover skills on the filesystem.
+- Install instructions for Gemini CLI, GitHub Copilot CLI, JetBrains Junie, the skills.sh CLI, and clients that discover skills on the filesystem.
 - Support and privacy sections in the README.
 - A CI workflow that parses every manifest, checks that the mirrored versions agree with `plugin.json`, and runs `claude plugin validate . --strict`.
 - A CLA signature workflow for pull request contributors.
